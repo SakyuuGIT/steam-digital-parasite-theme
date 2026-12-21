@@ -12,7 +12,7 @@ This theme is built on top of **[Simple Dark.](https://github.com/shdwmtr/simply
 
 1. Install **[Millennium](https://steambrew.app/)** (the Steam modding framework).
 2. Close Steam completely.
-3. Copy the `DigitalParasite` folder into your Steam installation:
+3. Copy the contents of this folder into a new `DigitalParasite` folder in your Steam installation:
    ```
    Steam/millennium/themes/DigitalParasite/
    ```
